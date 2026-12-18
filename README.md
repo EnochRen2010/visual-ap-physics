@@ -1,4 +1,4 @@
-# Visual Physics · AP Physics 1
+# Visual AP Physics
 
 [Open the lab](https://enochren2010.github.io/visual-ap-physics/) · [中文](https://enochren2010.github.io/visual-ap-physics/zh/)
 
